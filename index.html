@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Arquitectura de Software</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400&family=Montserrat:wght@400;700&display=swap"
+        rel="stylesheet">
+    <script src="https://kit.fontawesome.com/9b8103ef2f.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <header class="encabezado" id="inicio">
+    <div class="contenido-navegacion">
+        <div class="logo">
+            <h2>Arquitectura <span>de Software</span></h2>
+        </div>
+
+        <!-- Link Portada siempre visible -->
+        <div class="link-portada">
+            <a href="Principal.html">Portada</a>
+        </div>
+
+        <!-- Menú hamburguesa -->
+        <nav class="navegacion ocultar">
+            <a href="#inicio">Inicio</a>
+            <a href="#nosotros">Actualizaciones</a>
+            <a href="#servicios">Ayudas</a>
+            <a href="#contacto">Agendar cita con Docente</a>
+        </nav>
+        <div class="hamburguesa">
+            <span></span><span></span><span></span>
+        </div>
+    </div>
+</header>
+
+
+    <div class="ventajas">
+        <div class="contenido-ventajas contenedor">
+            <div class="ventaja">
+                <i class="fas fa-clock"></i>
+                <h3>Base del sistema</h3>
+                <p>La arquitectura define la estructura principal del software y sirve como guía de construcción. 
+                </p>
+            </div>
+            <div class="ventaja">
+                <i class="fas fa-paint-brush"></i>
+                <h3>Visión a largo plazo</h3>
+                <p>Permite planificar cómo crecerá, se mantendrá y se adaptará el sistema con el tiempo. :).
+                </p>
+            </div>
+            <div class="ventaja">
+                <i class="fas fa-code"></i>
+                <h3>Puente entre negocio y tecnología</h3>
+                <p>Alinea los objetivos de la organización con las decisiones técnicas para asegurar valor y calidad.
+
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <section class="nosotros contenedor" id="nosotros">
+        <h2>Sobre lo que haremos</h2>
+        <div class="contenido-nosotros">
+
+            <div class="texto-nosotros">
+                <h3>Realizaremos un análisis de la estructura del sistema</h3>
+                <p>La arquitectura de software es el diseño fundamental de un sistema, que organiza sus partes y define cómo se comunican para cumplir los objetivos. </p>
+                <a href="https://openwebinars.net/blog/arquitectura-de-software-que-es-y-que-tipos-existen/" target="_blank" class="btn bordes"> saber más</a>
+                 
+            </div>
+        </div>
+    </section>
+
+    <section class="servicios contenedor" id="servicios">
+        <h2>Ayudas</h2>
+        <div class="contenido-servicios">
+            <div class="servicio">
+                <i class="fas fa-headphones-alt"></i>
+                <h3>Videos</h3>
+                <p>Repositorio de material visual y tutoriales que facilitan el aprendizaje y la comprensión de las soluciones que ofrecemos.</p>
+            </div>
+            <div class="servicio">
+                <i class="fas fa-mobile-alt"></i>
+                <h3>Comunicación directa</h3>
+                <p>Canales inmediatos de contacto con el equipo para resolver dudas y garantizar soporte en cualquier dispositivo.</p>
+            </div>
+            <div class="servicio">
+                <i class="fas fa-cogs"></i>
+                <h3>Software personalizable</h3>
+                <p>Desarrollo de sistemas y páginas web ajustados a las necesidades del cliente, aplicando patrones de arquitectura de software.</p>
+            </div>
+            <div class="servicio">
+                <i class="fas fa-paint-brush"></i>
+                <h3>Diseño web</h3>
+                <p>Creación de interfaces modernas, responsivas y atractivas que brindan al usuario una experiencia intuitiva y eficiente.</p>
+            </div>
+            <div class="servicio">
+                <i class="fas fa-code"></i>
+                <h3>Ingenieria de software</h3>
+                <p>Aplicación de principios y metodologías que permiten diseñar, construir y mantener software de calidad, basado en una arquitectura sólida.</p>
+            </div>
+            <div class="servicio">
+                <i class="fas fa-database"></i>
+                <h3>Bases de datos</h3>
+                <p> Organización estructurada de la información que respalda las aplicaciones, asegurando disponibilidad, seguridad y escalabilidad.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contacto" id="contacto">
+        <h2>Contactate con un docente </h2>
+        <div class="contenido-contacto">
+            <div class="informacion-contacto">
+                <h3>Información de contacto</h3>
+                <p>Arquitectura de Software</p>
+                <p>Número de Docente </p>
+            </div>
+            <form class="formulario-contacto">
+                <div class="input-contacto">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" placeholder="Name">
+                </div>
+                <div class="input-contacto">
+                    <label for="correo">Correo</label>
+                    <input type="text" id="correo" placeholder="example@example.com">
+                </div>
+                <div class="input-contacto">
+                    <label for="telefono">Teléfono</label>
+                    <input type="text" id="telefono" placeholder="+51 987654321">
+                </div>
+                <div class="input-contacto">
+                    <label for="telefono">Mensaje</label>
+                    <textarea></textarea>
+                </div>
+                <div class="input-contacto">
+                    <input type="submit" value="Enviar" class="btn azul">
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="logo">
+            <h2>Arquitectura <span>de Software</span></h2>
+            <center>
+        </div>
+
+        <p>Todos los derechos reservados <span class="fecha"></span>  &copy; Desarollo por Gabriela</p>
+    </footer>
+    <script src="js/app.js"></script>
+</body>
+<foot>
+    
+        <section class="buttons">
+            <a href="https://es-la.facebook.com/business/industries/technology" target="_blank">
+            <img src="img/facebook.png" alt="facebook" width="100">
+
+        
+            <a href="https://twitter.com/abc_tecnologia" target="_blank">
+            <img src="img/twitter.png" alt="twitter" width="100">
+  
+                
+</foot>
+
+
+
+</html>
